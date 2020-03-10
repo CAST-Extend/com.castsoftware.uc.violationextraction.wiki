@@ -1,0 +1,83 @@
+Welcome to the com.castsoftware.uc.violationextraction wiki!
+>Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.        
+
+The extension is published under GNU LGPL v3 open source license
+
+# Table of content
+- [Introduction](#introduction)
+- [In what situation should you install this extension?](#situation)
+- [CAST AIP versions compatibility](#aipcompatibility)
+- [Supported DBMS servers](#supporteddbms)
+- [Configuration instructions](#configuration)
+- [Operation instructions](#Operation)
+   - [Source preparation and analysis configuration instructions](#preparation)
+   - [Analysis processing](#analysis)
+   - [Checks to be performed upon analysis](#checks)
+- [What results can you expect?](#expect)
+   - [List of custom objects](#objects)
+   - [List of links between custom objects](#links)
+   - [Sample graphical view in Enlighten](#graphical)
+   - [List of quality rules](#rules)
+- [Known issues](#KnownIssues)
+- [Limitations and potential enhancements](#limitations)
+- [Release Notes](#rn)
+
+<a name="introduction"></a>
+# Introduction 
+This extension allow export the violations for CAST Engineering Dashboard REST API into a CSV file report. Several filters are possible.  
+It allows also to create if required action plan items from the above created filter, or violations exclusions 
+
+<a name="situation"></a>
+# In what situation should you install this extension?
+When you want to generate an CSV report containing the list of quality rules violations for the CAST AIP plateform  
+When you want to create automated action plan based on several technical criteria (quality rule name, object fullname, violations status, ...)
+When you want to create automated exclusions based on several technical criteria (quality rule name, object fullname, violations status, ...)      
+
+<a name="aipcompatibility"></a>
+# CAST AIP versions compatibility
+
+This extension is compatible with all AIP versions 8.3.x  
+<a name="supporteddbms"></a>
+# Supported DBMS servers
+N/A
+
+<a name="configuration"></a>
+# Configuration instructions
+
+You need to configure either the batch file provided, or the command line running the python script.
+
+<a name="operation"></a>
+# Operation instructions
+Requires a Python runtime 3.4
+Run the batch file or the command line running the python script
+
+<a name="expect"></a>
+# What results can you expect?
+(option) 1 CSV file containing the list of violations corresponding to the filters configured   
+(option) if the option is selected, the violations can be added in the action  
+(option) if the option is selected, the violations can be excluded   
+
+Data extracted :  
+- Quality rule id
+- Quality rule name
+- Object full name
+- to be completed
+
+<a name="links"></a>
+## Links
+N/A
+<a name="rules"></a>
+## List of quality rules
+N/A
+
+<a name="knownIssues"></a>
+# Known issues
+- Some quality rules information contain unicode characters which is provokes the script to abort, except for a set unicode character already identified 
+
+<a name="limitations"></a>
+- None
+  
+<a name="rn"></a>
+# Release Notes
+## Version 1.0.1
+* Initial version published
