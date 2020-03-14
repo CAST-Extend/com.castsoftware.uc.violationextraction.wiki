@@ -80,10 +80,10 @@ Data extracted :
 - List of technical criteria id/name contribution (Simple/Intermediate/Full)  
 - List of business criteria id/name contribution (Simple/Intermediate/Full)  
 - List of quality standards (Full)  
-- PRI for selected business criterion (Simple/Intermediate/Full), if the -businesscriterionfilter parameter is defined with the id of one business criterion  
-- PRI Security, Efficiency, Robustness, Transferability, Changeability (Full)  
-- Number and list (name + TRI) of transactions for which the component is contributing to (Full)  
-- Number and list (name + TRI) of transactions for which the component is contributing to, for Security, Efficiency, Robustness, Transferability, Changeability (Full)  
+- PRI for selected business criterion (Intermediate/Full), if the -businesscriterionfilter parameter is defined with the id of one business criterion  
+- PRI Security, Efficiency, Robustness, Transferability, Changeability (Intermediate/Full)  
+- Number and list (name + TRI) of transactions for which the component is contributing to (Intermediate/Full)
+- Number and list (name + TRI) of transactions for which the component is contributing to, for Security, Efficiency, Robustness, Transferability, Changeability (Intermediate/Full)  
 - Component number of critical violations, cyclomatic complexity, LOC, number of comments lines, Ratio comment/code lines (Full)  
 - Action plan tag (priority), status & comment, if any for this violation (Simple/Intermediate/Full)  
 - Exclusion request & comment, if any exclusion request has been done for this violation (Simple/Intermediate/Full)  
