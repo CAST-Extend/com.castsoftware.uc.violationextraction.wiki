@@ -60,7 +60,7 @@ For each application, and only for the last snapshot :
 
 Data extracted :  
 - Application name (Simple/Intermediate/Full)  
-- Snapshot date and version
+- Snapshot date and version  
 - Index of the violation number filtered (Simple/Intermediate/Full)  
 - Total number of of the critical violations in the application (Simple/Intermediate/Full)  
 - Total number of of the violations in the application (Simple/Intermediate/Full)  
@@ -70,8 +70,7 @@ Data extracted :
 - Quality rule maximum weight, contribution weight to technical criteria (Simple/Intermediate/Full) 
 - Quality rule compounded weight, cumulated weight contribution to TQI (Simple/Intermediate/Full) 
 - Quality rule compounded weight formula, contribution to TQI (Simple/Intermediate/Full)  
-- Quality rule failed checks, compliance ratio, number of added violations,number of removed violations  
-
+- Quality rule failed checks, compliance ratio, number of added violations,number of removed violations    
 - Component type (Full)  
 - Component location aka full name (Simple/Intermediate/Full)  
 - Violation status (Simple/Intermediate/Full)  
