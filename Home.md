@@ -141,7 +141,7 @@ N/A
 # Release Notes
 ## Version 1.0.2
 Add the quality rules failed checks, compliance ratio, # of added violations and # of removed violations
-Add the snapshot date and version
+Add the snapshot date and version  
 Add the line numbers in the source code sniplets
 
 ## Version 1.0.1
