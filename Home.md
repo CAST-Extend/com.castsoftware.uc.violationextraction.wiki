@@ -14,18 +14,15 @@ The extension is published under GNU LGPL v3 open source license
    - [Analysis processing](#analysis)
    - [Checks to be performed upon analysis](#checks)
 - [What results can you expect?](#expect)
-   - [List of custom objects](#objects)
-   - [List of links between custom objects](#links)
-   - [Sample graphical view in Enlighten](#graphical)
-   - [List of quality rules](#rules)
 - [Known issues](#KnownIssues)
 - [Limitations and potential enhancements](#limitations)
 - [Release Notes](#rn)
 
 <a name="introduction"></a>
 # Introduction 
-This extension allow export the violations for CAST Engineering Dashboard REST API into a CSV file report. Several filters are possible.  
-It allows also to create if required action plan items from the above created filter, or violations exclusions 
+Prioritize the violations on the PRI, TRI, and many others criterias.   
+Export the violations for CAST Engineering Dashboard REST API into a CSV report.  
+Inject selected violations into action plan or exclusions  
 
 <a name="situation"></a>
 # In what situation should you install this extension?
