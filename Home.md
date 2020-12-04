@@ -21,8 +21,8 @@ The extension is published under GNU LGPL v3 open source license
 <a name="introduction"></a>
 # Introduction 
 Prioritize the violations on the PRI, TRI, and many others criterias.   
-Export the violations for CAST Engineering Dashboard REST API into a CSV report.  
-Inject selected violations into action plan or exclusions  
+Export the violations for CAST Engineering Dashboard REST API into a CSV report.
+Inject selected violations into action plan or exclusions
 
 <a name="situation"></a>
 # In what situation should you install this extension?
@@ -137,6 +137,9 @@ None
 - The Full extraction and/or with the code sniplet can take up to several hours for an application containing 70k to 100k violations. This limitation cannot be removed because thoushands of rest API calls a done in this case. Depending of the level of detail you need, you should consider applied some filters (critical rules only, ...).
 <a name="rn"></a>
 # Release Notes
+## Version 1.0.7
+Simplify the batch file  
+Add option to generate a CASTArchitect file containing the list of violations
 ## Version 1.0.6
 Performance improvement for the Full level detail    
 Minor fixed in the source code extraction  
