@@ -41,13 +41,13 @@ N/A
 
 <a name="configuration"></a>
 # Configuration instructions
-You need to configure either the batch file provided, or the command line running the python script.
-You need to provide the CAST Engineering Dashboard URL and credentials.
+You need to configure either the batch file provided, or the command line running the python script.   
+You need to provide the CAST Engineering Dashboard URL and credentials.   
 <a name="operation"></a>
 # Operation instructions
-Requires a Python runtime 3.7+ and python libraries installad : pandas, requests and xlsxwriter
-Configure the filters if you don't want to see all the application violations, or want a better performance.
-Run the batch file or the command line running the python script
+Requires a Python runtime 3.7+ and python libraries installad : pandas, requests and xlsxwriter   
+Configure the filters if you don't want to see all the application violations, or want a better performance.   
+Run the batch file or the command line running the python script   
 
 <a name="expect"></a>
 # What results can you expect?
