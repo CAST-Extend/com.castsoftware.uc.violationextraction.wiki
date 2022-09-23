@@ -131,7 +131,7 @@ The algorithm will prioritize :
 - the rules that have violations and are related to the quality standards listed in the csv file, the ones listed in the csv file first   
 - else the rules listed in the csv file, using the priority order to prioritize   
 - else the others rules   
-
+For a given rule, the violations are prioritized by PRI   
 
 <a name="links"></a>
 ## Links
