@@ -124,6 +124,15 @@ Violations parameter filters available:
 - Log level -loglevel INFO/DEBUG, default INFO  
 - Maximum number of rows -nbrows int value, default 1000000000 (has a high impact of performance, but is truncating the data)  
 
+2 files allow to prioritize the quality rules to add to automated action plans (separator to used is ";") :   
+- quality standards priority for action plan.csv: first column must contain the quality standard tag, i.e. CWE/CWE-89   
+- quality rules priority for action plan.csv: first column must contain the quality rule id, i.e. 7742 for "Avoid SQL injection" rule   
+The algorithm will prioritize :   
+- the rules that have violations and are related to the quality standards listed in the csv file, the ones listed in the csv file first   
+- else the rules listed in the csv file, using the priority order to prioritize   
+- else the others rules   
+
+
 <a name="links"></a>
 ## Links
 N/A
