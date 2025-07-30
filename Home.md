@@ -152,9 +152,13 @@ None
 - The Full extraction and/or with the code sniplet can take up to several hours for an application containing 70k to 100k violations. This limitation cannot be removed because thoushands of rest API calls a done in this case. Depending of the level of detail you need, you should consider applied some filters (critical rules only, ...).
 <a name="rn"></a>
 # Release Notes
+## Version 1.1.7
+Add the module(s) for each violation, when the 2 new parameters are set : options=modules and modulefiler=$all      
+For each health factor Robustness, Efficiency, Security, Changeability and Transferability : add a new column and set to TRUE when the violation is impacting this Health Factor     
 ## Version 1.1.6
 Add a is_mainframe parameter if you want to export the code sniplet for Mainframe application, in combination with displaysource parameter  
 Fix the python regexp expressions warning for new python version
+Now requires Python 3.12 and above  
 ## Version 1.1.5
 Improve performance when adding a filter of quality rules ids, and it's not possible anymore to combine this filter with critical rules only, or business criterion filter  
 Fix an issue in the 2 filters actionplanfilter and exclusionrequestfilter  
